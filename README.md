@@ -1,2 +1,2 @@
-# Data-and-Design-Midterm-Project
-A project to DJ with
+# Data and Design Midterm Project
+A brief description of my project...
